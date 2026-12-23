@@ -1,2 +1,2 @@
 # kinectic-string
-a glow green/neon flowing kinetic string just for fun 
+Neon green kinetic string animation in JavaScript.
